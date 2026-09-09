@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0C1016" />
+  <meta name="description" content="JUST — empreendimentos autorais que unem arquitetura, engenharia e propósito para transformar cidades e vidas." />
+  <meta property="og:title" content="JUST — Arquitetura e empreendimentos autorais" />
+  <meta property="og:description" content="Projetos autorais que unem design, inteligência e propósito." />
+  <meta property="og:image" content="assets/blank-residence.png" />
+  <link rel="icon" type="image/png" href="assets/Prancheta%20100.png" />
+  <title>JUST — Arquitetura e empreendimentos autorais</title>
+  <link rel="stylesheet" href="assets/css/site.css" />
+</head>
+<body class="is-loading">
+
+  <!-- LOADER REVEAL -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <video class="loader-video" src="assets/video-01.mp4" muted playsinline loop preload="auto"></video>
+    <div class="loader-panel">
+      <div class="loader-inner">
+        <img class="loader-logo" src="assets/logo-navy.png" alt="" />
+        <div class="loader-line"><i></i></div>
+        <div class="loader-foot"><span>O essencial permanece.</span><span class="loader-count">000</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"><span></span></div>
+
+  <!-- BARRA DE ROLAGEM PRÓPRIA (a nativa é ocultada no CSS) -->
+  <div class="scrollbar" id="scrollbar">
+    <div class="sb-track"><span class="sb-thumb"></span></div>
+    <span class="sb-label"></span>
+  </div>
+
+  <header class="header">
+    <a class="brand" href="#top" data-goto="#top" aria-label="JUST — Início"><img src="assets/logo-white.png" alt="JUST" /></a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a data-goto="#manifesto">A JUST</a>
+      <a data-goto="#empreendimentos">Empreendimentos</a>
+      <a data-goto="#pilares">JustFix</a>
+      <a data-goto="#assinatura">Just+</a>
+      <a data-goto="#contato">Contato</a>
+    <button class="menu-trigger" id="menuTrigger" type="button" aria-label="Abrir menu" aria-controls="menuOverlay" aria-expanded="false"><span class="hamb"><span></span></span></button>
+    </nav>
+  </header>
+
+  <div id="smooth-wrapper">
+   <div id="smooth-content">
+    <main id="top">
+       <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow">A essência permanece.</div>
+          <h1 aria-label="Construímos o futuro do morar.">
+            <span><b>Construímos</b></span>
+            <span><b>o futuro do morar.</b></span>
+          </h1>
+          <p class="hero-lead">Projetos autorais que unem design, inteligência e propósito para transformar cidades e vidas.</p>
+          <div class="hero-actions">
+            <a class="btn-primary magnetic" href="#manifesto" data-goto="#manifesto" data-cursor="EXPLORAR"><span class="btn-circle">↗</span><span>Conheça a JUST</span></a>
+            <a class="manifesto-link" href="#empreendimentos" data-goto="#empreendimentos" data-cursor="PLAY"><span class="play">▶</span><span>Ver empreendimentos</span></a>
+          </div>
+        </div>
+
+         <div class="stage" id="heroStage">
+          <div class="orbit"></div>
+          <div class="video-shell" id="videoShell" data-cursor="DRAG">
+              <video class="hero-video active" src="assets/video-01.mp4" poster="assets/blank-residence.png" muted playsinline loop preload="auto"></video>
+              <video class="hero-video" src="assets/video-02.mp4" poster="assets/neo-house.jpg" muted playsinline loop preload="none"></video>
+              <video class="hero-video" src="assets/video-03.mp4" poster="assets/traveza.jpg" muted playsinline loop preload="none"></video>
+           </div>
+           <div class="stage-tag"><small>Em destaque</small><strong id="heroProjectName">BLANK RESIDENCE</strong><br><a href="#empreendimentos" data-goto="#empreendimentos">Saiba mais <i>→</i></a></div>
+           <div class="stage-arrows"><button class="prev" aria-label="Vídeo anterior">←</button><button class="next" aria-label="Próximo vídeo">→</button></div>
+           <div class="thumbs" aria-label="Selecionar vídeo">
+             <button class="thumb active" data-slide="0"><img src="assets/blank-residence.png" alt="Blank Residence" /></button>
+             <button class="thumb" data-slide="1"><img src="assets/neo-house.jpg" alt="Neo House" /></button>
+             <button class="thumb" data-slide="2"><img src="assets/traveza.jpg" alt="Travéza" /></button>
+          </div>
+        </div>
+          <div class="hero-scroll">scroll</div>
+       </section>
+
+      <section class="manifesto" id="manifesto">
+        <div class="number">J</div>
+        <div class="curve"></div>
+        <div data-reveal><div class="manifesto-kicker">Não fazemos o óbvio.</div><h2>O extraordinário começa no detalhe.</h2></div>
+        <div data-reveal><p>Na JUST, arquitetura, engenharia e experiência caminham juntas. Cada empreendimento nasce de uma leitura precisa do lugar, de quem vai viver ali e do que precisa permanecer ao longo do tempo.</p></div>
+      </section>
+
+      <section class="projects" id="empreendimentos">
+        <div class="section-head" data-reveal>
+          <div><div class="mini">Empreendimentos em destaque</div><h2>Projetos que elevam o padrão de viver.</h2></div>
+           <a href="#empreendimentos" data-goto="#empreendimentos">Ver todos <span>→</span></a>
+        </div>
+        <div class="project-grid">
+          <article class="project-card" data-project="0" data-cursor="VER" data-reveal role="button" tabindex="0" aria-label="Ver Blank Residence">
+            <video src="assets/video-03.mp4" poster="assets/blank-residence.png" muted playsinline loop preload="none"></video>
+            <span class="project-index">01</span><div class="project-info"><div><strong>BLANK RESIDENCE</strong><small>Residencial de alto padrão</small></div><span class="project-go">→</span></div>
+          </article>
+          <article class="project-card" data-project="1" data-cursor="VER" data-reveal role="button" tabindex="0" aria-label="Ver Neo House">
+            <video src="assets/video-02.mp4" poster="assets/neo-house.jpg" muted playsinline loop preload="none"></video>
+            <span class="project-index">02</span><div class="project-info"><div><strong>NEO HOUSE</strong><small>Arquitetura contemporânea</small></div><span class="project-go">→</span></div>
+          </article>
+          <article class="project-card" data-project="2" data-cursor="VER" data-reveal role="button" tabindex="0" aria-label="Ver Travéza">
+            <video src="assets/video-01.mp4" poster="assets/traveza.jpg" muted playsinline loop preload="none"></video>
+            <span class="project-index">03</span><div class="project-info"><div><strong>TRAVÉZA</strong><small>Residencial contemporâneo</small></div><span class="project-go">→</span></div>
+          </article>
+          <article class="project-card" data-project="3" data-cursor="VER" data-reveal role="button" tabindex="0" aria-label="Ver Cipriano">
+            <img src="assets/cipriano.jpg" alt="Cipriano" loading="lazy" />
+            <span class="project-index">04</span><div class="project-info"><div><strong>CIPRIANO</strong><small>Residencial de alto padrão</small></div><span class="project-go">→</span></div>
+          </article>
+       </div>
+      </section>
+
+      <!-- NEXT PROJECT -->
+      <section class="next-project" id="proximo">
+        <div class="np-track" id="npTrack">
+          <div class="np-sticky">
+            <div class="np-meta">Próximo · <b class="np-count">01</b> / 04</div>
+            <div class="np-card" id="npCard" data-cursor="VER">
+              <video class="np-video" src="assets/video-03.mp4" poster="assets/blank-residence.png" muted playsinline loop preload="none"></video>
+              <video class="np-video" src="assets/video-02.mp4" poster="assets/neo-house.jpg" muted playsinline loop preload="none"></video>
+              <video class="np-video" src="assets/video-01.mp4" poster="assets/traveza.jpg" muted playsinline loop preload="none"></video>
+              <img class="np-video" src="assets/cipriano.jpg" alt="Cipriano" loading="lazy" />
+              <div class="np-overlay">
+                <small>Próximo empreendimento</small>
+                <strong class="np-title">BLANK RESIDENCE</strong>
+              </div>
+            </div>
+            <div class="np-hint">continue rolando</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pillars" id="pilares" data-reveal>
+        <article class="pillar"><div class="pillar-icon"></div><h3>Design</h3><p>Arquitetura autoral que une estética, função e atemporalidade.</p><span class="arr">↗</span></article>
+        <article class="pillar"><div class="pillar-icon"></div><h3>Inteligência</h3><p>Tecnologia e processos que garantem precisão e eficiência.</p><span class="arr">↗</span></article>
+        <article class="pillar"><div class="pillar-icon"></div><h3>Qualidade</h3><p>Materiais selecionados e execução impecável em cada etapa.</p><span class="arr">↗</span></article>
+        <article class="pillar"><div class="pillar-icon"></div><h3>Personalização</h3><p>Soluções exclusivas pensadas para traduzir seu estilo de vida.</p><span class="arr">↗</span></article>
+      </section>
+
+      <section class="signature" id="assinatura">
+        <div data-reveal><div class="big45">45<span>anos</span></div><h2>construindo com inteligência.</h2></div>
+        <div class="signature-copy" data-reveal><p>Mais que construir espaços, criamos legados. Uma trajetória marcada pela confiança, inovação e pelo compromisso com o que realmente importa.</p><a href="#contato" data-goto="#contato">Nossa história <span>→</span></a></div>
+      </section>
+
+      <!-- FOOTER PLAYGROUND -->
+      <div class="playground" id="playground" aria-hidden="true">
+        <h2 class="pg-title">O que fazemos<small>arraste o cursor</small></h2>
+        <span class="pg-word" data-x="8"  data-y="14">Incorporação</span>
+        <span class="pg-word solid" data-x="30" data-y="8">Arquitetura</span>
+        <span class="pg-word" data-x="58" data-y="15">Engenharia</span>
+        <span class="pg-word" data-x="80" data-y="9">Paisagismo</span>
+        <span class="pg-word" data-x="6"  data-y="46">Interiores</span>
+        <span class="pg-word" data-x="82" data-y="44">JustFix</span>
+        <span class="pg-word" data-x="12" data-y="76">Urbanismo</span>
+        <span class="pg-word solid" data-x="36" data-y="84">Just+</span>
+        <span class="pg-word" data-x="60" data-y="78">Pós-obra</span>
+        <span class="pg-word" data-x="84" data-y="70">Consultoria</span>
+      </div>
+
+      <footer class="footer" id="contato" data-footer-parallax>
+        <div class="footer-backdrop" aria-hidden="true"><img class="footer-logo" src="assets/logo-navy.png" alt="" /></div>
+        <div class="footer-inner">
+          <div class="footer-main">
+            <div class="footer-links">
+              <div class="footer-link-group">
+                <span class="footer-link-title">Empreendimentos</span>
+                <a class="footer-link" href="#empreendimentos" data-project-link="0">BLANK RESIDENCE <span>↗</span></a>
+                <a class="footer-link" href="#empreendimentos" data-project-link="1">NEO HOUSE <span>↗</span></a>
+                <a class="footer-link" href="#empreendimentos" data-project-link="2">TRAVÉZA <span>↗</span></a>
+                <a class="footer-link" href="#empreendimentos" data-project-link="3">CIPRIANO <span>↗</span></a>
+              </div>
+              <div class="footer-link-group">
+                <span class="footer-link-title">Explore</span>
+                <a class="footer-link" href="#manifesto" data-goto="#manifesto">A JUST <span>↗</span></a>
+                <a class="footer-link" href="#pilares" data-goto="#pilares">JustFix <span>↗</span></a>
+                <a class="footer-link" href="#assinatura" data-goto="#assinatura">Just+ <span>↗</span></a>
+              </div>
+              <div class="footer-link-group">
+                <span class="footer-link-title">Conecte</span>
+                <a class="footer-link" href="mailto:contato@construtorajust.com.br">E-mail <span>↗</span></a>
+                <a class="footer-link" href="#top" data-goto="#top">Voltar ao topo <span>↗</span></a>
+                <span class="footer-link-note">Maringá · Paraná · Brasil</span>
+              </div>
+            </div>
+            <div class="footer-hover-stage" aria-hidden="true">
+              <div class="footer-preview"><img src="assets/blank-residence.png" alt="" /></div>
+            </div>
+          </div>
+
+          <div class="footer-cta">
+            <div><span class="footer-kicker">Pronto para começar?</span><h2>Vamos construir algo extraordinário juntos?</h2></div>
+            <div class="footer-cta-action"><p>Fale com nosso time e descubra como podemos transformar seu próximo projeto em realidade.</p><a class="btn-primary magnetic" href="mailto:contato@construtorajust.com.br" data-cursor="FALAR"><span>Falar com a JUST</span><span>→</span></a></div>
+          </div>
+
+          <div class="footer-base"><span>O essencial permanece.</span><span>© 2026 JUST. Todos os direitos reservados.</span></div>
+        </div>
+      </footer>
+    </main>
+   </div>
+  </div>
+
+  <!-- SECTION TRANSITION CURTAIN -->
+  <div class="curtain" id="curtain" aria-hidden="true">
+    <video src="assets/video-02.mp4" muted playsinline loop preload="auto"></video>
+    <div class="curtain-label">
+      <img class="curtain-logo" src="assets/logo-white.png" alt="JUST" />
+      <span class="curtain-text"></span>
+    </div>
+  </div>
+
+  <aside class="menu-overlay" id="menuOverlay" role="dialog" aria-modal="true" aria-label="Menu principal" aria-hidden="true">
+    <button class="menu-close" type="button" aria-label="Fechar menu">×</button>
+    <div class="menu-left">
+      <nav class="menu-links">
+        <a href="#manifesto" data-goto="#manifesto">A JUST</a>
+        <a class="active" href="#empreendimentos" data-goto="#empreendimentos">EMPREENDIMENTOS</a>
+        <a href="#pilares" data-goto="#pilares">JUSTFIX</a>
+        <a href="#assinatura" data-goto="#assinatura">JUST+</a>
+        <a href="#contato" data-goto="#contato">CONTATO</a>
+      </nav>
+      <div class="menu-meta">45 anos · Maringá · Paraná</div>
+    </div>
+    <div class="menu-preview"><img src="assets/neo-house.jpg" alt="Arquitetura JUST" loading="lazy" /></div>
+  </aside>
+
+  <aside class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalProjectTitle" aria-describedby="modalProjectDescription" aria-hidden="true">
+    <div class="modal-media"><video muted playsinline loop></video><img class="modal-image" src="" alt="" /></div>
+    <div class="modal-copy">
+      <button class="modal-close" type="button" aria-label="Fechar projeto">×</button>
+      <div class="mini">Empreendimento</div><h3 id="modalProjectTitle">BLANK RESIDENCE</h3>
+      <p id="modalProjectDescription">Uma leitura premium do viver contemporâneo, com arquitetura, paisagismo e experiência pensados como um único sistema.</p>
+      <div class="modal-tabs" aria-label="Informações do empreendimento"><div><span>Categoria</span><span id="modalProjectType">Residencial de alto padrão</span></div><div><span>Localização</span><span id="modalProjectLocation">Maringá · Paraná · Brasil</span></div><div><span>Projeto</span><span id="modalProjectIndex">01 / 04</span></div></div>
+      <a class="btn-primary modal-contact" href="mailto:contato@construtorajust.com.br" data-cursor="INTERESSE"><span>Tenho interesse</span><span>→</span></a>
+    </div>
+  </aside>
+
+  <script src="assets/js/gsap.min.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/motion.js"></script>
+</body>
+</html>
