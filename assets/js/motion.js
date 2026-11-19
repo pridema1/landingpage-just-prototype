@@ -147,7 +147,7 @@
     var title = $('.np-title', card);
     var count = $('.np-count');
     var hint = $('.np-hint');
-    var names = ['BLANK RESIDENCE', 'NEO HOUSE', 'TRAVÉZA', 'CIPRIANO'];
+    var names = ['BLANK RESIDENCE', 'NEO HOUSE', 'TRAVÉZA', 'CIPRIANO', 'MATERA'];
     var current = -1;
     var last = -1;
 
@@ -184,7 +184,7 @@
                                 lerp(RB0, 0, e) + 'px ' + lerp(R0, 0, e) + 'px';
       hint.style.opacity = String(1 - clamp(p * 3, 0, 1));
 
-      setIndex(clamp(Math.floor(p * 4), 0, 3));
+      setIndex(clamp(Math.floor(p * names.length), 0, names.length - 1));
     };
 
     setIndex(0);

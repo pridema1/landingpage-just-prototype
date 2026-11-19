@@ -20,6 +20,8 @@ Arquivos:
   assets/neo-house.jpg       capas oficiais dos empreendimentos
   assets/traveza.jpg
   assets/cipriano.jpg
+  assets/projects/             renders oficiais dos catálogos por empreendimento
+  empreendimentos/              páginas Blank Residence, Matera, NEO House e Travéza
 
 Efeitos vindos do SOHub:
 - loader reveal: painel claro abre por clip-path sobre vídeo em tela cheia,

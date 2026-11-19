@@ -7,7 +7,7 @@
   <meta name="description" content="JUST — empreendimentos autorais que unem arquitetura, engenharia e propósito para transformar cidades e vidas." />
   <meta property="og:title" content="JUST — Arquitetura e empreendimentos autorais" />
   <meta property="og:description" content="Projetos autorais que unem design, inteligência e propósito." />
-  <meta property="og:image" content="assets/blank-residence.png" />
+  <meta property="og:image" content="assets/projects/blank-residence/cover.jpg" />
   <link rel="icon" type="image/png" href="assets/Prancheta%20100.png" />
   <title>JUST — Arquitetura e empreendimentos autorais</title>
   <link rel="stylesheet" href="assets/css/site.css" />
@@ -67,9 +67,9 @@
          <div class="stage" id="heroStage">
           <div class="orbit"></div>
           <div class="video-shell" id="videoShell" data-cursor="DRAG">
-              <video class="hero-video active" src="assets/video-01.mp4" poster="assets/blank-residence.png" muted playsinline loop preload="auto"></video>
-              <video class="hero-video" src="assets/video-02.mp4" poster="assets/neo-house.jpg" muted playsinline loop preload="none"></video>
-              <video class="hero-video" src="assets/video-03.mp4" poster="assets/traveza.jpg" muted playsinline loop preload="none"></video>
+              <video class="hero-video active" src="assets/video-01.mp4" poster="assets/projects/blank-residence/cover.jpg" muted playsinline loop preload="auto"></video>
+              <video class="hero-video" src="assets/video-02.mp4" poster="assets/projects/neo/cover.jpg" muted playsinline loop preload="none"></video>
+              <video class="hero-video" src="assets/video-03.mp4" poster="assets/projects/traveza/cover.jpg" muted playsinline loop preload="none"></video>
            </div>
            <div class="stage-tag"><small>Em destaque</small><strong id="heroProjectName">BLANK RESIDENCE</strong><br><a href="#empreendimentos" data-goto="#empreendimentos">Saiba mais <i>→</i></a></div>
            <div class="stage-arrows"><button class="prev" aria-label="Vídeo anterior">←</button><button class="next" aria-label="Próximo vídeo">→</button></div>
@@ -95,22 +95,26 @@
            <a href="#empreendimentos" data-goto="#empreendimentos">Ver todos <span>→</span></a>
         </div>
         <div class="project-grid">
-          <article class="project-card" data-project="0" data-cursor="VER" data-reveal role="button" tabindex="0" aria-label="Ver Blank Residence">
-            <video src="assets/video-03.mp4" poster="assets/blank-residence.png" muted playsinline loop preload="none"></video>
+          <a class="project-card" href="empreendimentos/blank-residence.html" data-cursor="VER" data-reveal aria-label="Ver Blank Residence">
+            <video src="assets/video-03.mp4" poster="assets/projects/blank-residence/cover.jpg" muted playsinline loop preload="none"></video>
             <span class="project-index">01</span><div class="project-info"><div><strong>BLANK RESIDENCE</strong><small>Residencial de alto padrão</small></div><span class="project-go">→</span></div>
-          </article>
-          <article class="project-card" data-project="1" data-cursor="VER" data-reveal role="button" tabindex="0" aria-label="Ver Neo House">
-            <video src="assets/video-02.mp4" poster="assets/neo-house.jpg" muted playsinline loop preload="none"></video>
+          </a>
+          <a class="project-card" href="empreendimentos/neo-house.html" data-cursor="VER" data-reveal aria-label="Ver Neo House">
+            <video src="assets/video-02.mp4" poster="assets/projects/neo/cover.jpg" muted playsinline loop preload="none"></video>
             <span class="project-index">02</span><div class="project-info"><div><strong>NEO HOUSE</strong><small>Arquitetura contemporânea</small></div><span class="project-go">→</span></div>
-          </article>
-          <article class="project-card" data-project="2" data-cursor="VER" data-reveal role="button" tabindex="0" aria-label="Ver Travéza">
-            <video src="assets/video-01.mp4" poster="assets/traveza.jpg" muted playsinline loop preload="none"></video>
+          </a>
+          <a class="project-card" href="empreendimentos/traveza.html" data-cursor="VER" data-reveal aria-label="Ver Travéza">
+            <video src="assets/video-01.mp4" poster="assets/projects/traveza/cover.jpg" muted playsinline loop preload="none"></video>
             <span class="project-index">03</span><div class="project-info"><div><strong>TRAVÉZA</strong><small>Residencial contemporâneo</small></div><span class="project-go">→</span></div>
-          </article>
-          <article class="project-card" data-project="3" data-cursor="VER" data-reveal role="button" tabindex="0" aria-label="Ver Cipriano">
+          </a>
+          <a class="project-card" href="#contato" data-goto="#contato" data-cursor="INTERESSE" data-reveal aria-label="Falar sobre Cipriano">
             <img src="assets/cipriano.jpg" alt="Cipriano" loading="lazy" />
             <span class="project-index">04</span><div class="project-info"><div><strong>CIPRIANO</strong><small>Residencial de alto padrão</small></div><span class="project-go">→</span></div>
-          </article>
+          </a>
+          <a class="project-card" href="empreendimentos/matera.html" data-cursor="VER" data-reveal aria-label="Ver Matera">
+            <img src="assets/projects/matera/cover.jpg" alt="Fachada do empreendimento Matera" loading="lazy" />
+            <span class="project-index">05</span><div class="project-info"><div><strong>MATERA</strong><small>Residencial · Maringá</small></div><span class="project-go">→</span></div>
+          </a>
        </div>
       </section>
 
@@ -118,12 +122,13 @@
       <section class="next-project" id="proximo">
         <div class="np-track" id="npTrack">
           <div class="np-sticky">
-            <div class="np-meta">Próximo · <b class="np-count">01</b> / 04</div>
+            <div class="np-meta">Próximo · <b class="np-count">01</b> / 05</div>
             <div class="np-card" id="npCard" data-cursor="VER">
-              <video class="np-video" src="assets/video-03.mp4" poster="assets/blank-residence.png" muted playsinline loop preload="none"></video>
-              <video class="np-video" src="assets/video-02.mp4" poster="assets/neo-house.jpg" muted playsinline loop preload="none"></video>
-              <video class="np-video" src="assets/video-01.mp4" poster="assets/traveza.jpg" muted playsinline loop preload="none"></video>
+              <video class="np-video" src="assets/video-03.mp4" poster="assets/projects/blank-residence/cover.jpg" muted playsinline loop preload="none"></video>
+              <video class="np-video" src="assets/video-02.mp4" poster="assets/projects/neo/cover.jpg" muted playsinline loop preload="none"></video>
+              <video class="np-video" src="assets/video-01.mp4" poster="assets/projects/traveza/cover.jpg" muted playsinline loop preload="none"></video>
               <img class="np-video" src="assets/cipriano.jpg" alt="Cipriano" loading="lazy" />
+              <img class="np-video" src="assets/projects/matera/cover.jpg" alt="Matera" loading="lazy" />
               <div class="np-overlay">
                 <small>Próximo empreendimento</small>
                 <strong class="np-title">BLANK RESIDENCE</strong>
@@ -168,10 +173,11 @@
             <div class="footer-links">
               <div class="footer-link-group">
                 <span class="footer-link-title">Empreendimentos</span>
-                <a class="footer-link" href="#empreendimentos" data-project-link="0">BLANK RESIDENCE <span>↗</span></a>
-                <a class="footer-link" href="#empreendimentos" data-project-link="1">NEO HOUSE <span>↗</span></a>
-                <a class="footer-link" href="#empreendimentos" data-project-link="2">TRAVÉZA <span>↗</span></a>
-                <a class="footer-link" href="#empreendimentos" data-project-link="3">CIPRIANO <span>↗</span></a>
+                <a class="footer-link" href="empreendimentos/blank-residence.html">BLANK RESIDENCE <span>↗</span></a>
+                <a class="footer-link" href="empreendimentos/neo-house.html">NEO HOUSE <span>↗</span></a>
+                <a class="footer-link" href="empreendimentos/traveza.html">TRAVÉZA <span>↗</span></a>
+                <a class="footer-link" href="#contato" data-goto="#contato">CIPRIANO <span>↗</span></a>
+                <a class="footer-link" href="empreendimentos/matera.html">MATERA <span>↗</span></a>
               </div>
               <div class="footer-link-group">
                 <span class="footer-link-title">Explore</span>
@@ -185,9 +191,6 @@
                 <a class="footer-link" href="#top" data-goto="#top">Voltar ao topo <span>↗</span></a>
                 <span class="footer-link-note">Maringá · Paraná · Brasil</span>
               </div>
-            </div>
-            <div class="footer-hover-stage" aria-hidden="true">
-              <div class="footer-preview"><img src="assets/blank-residence.png" alt="" /></div>
             </div>
           </div>
 
@@ -225,17 +228,6 @@
       <div class="menu-meta">45 anos · Maringá · Paraná</div>
     </div>
     <div class="menu-preview"><img src="assets/neo-house.jpg" alt="Arquitetura JUST" loading="lazy" /></div>
-  </aside>
-
-  <aside class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalProjectTitle" aria-describedby="modalProjectDescription" aria-hidden="true">
-    <div class="modal-media"><video muted playsinline loop></video><img class="modal-image" src="" alt="" /></div>
-    <div class="modal-copy">
-      <button class="modal-close" type="button" aria-label="Fechar projeto">×</button>
-      <div class="mini">Empreendimento</div><h3 id="modalProjectTitle">BLANK RESIDENCE</h3>
-      <p id="modalProjectDescription">Uma leitura premium do viver contemporâneo, com arquitetura, paisagismo e experiência pensados como um único sistema.</p>
-      <div class="modal-tabs" aria-label="Informações do empreendimento"><div><span>Categoria</span><span id="modalProjectType">Residencial de alto padrão</span></div><div><span>Localização</span><span id="modalProjectLocation">Maringá · Paraná · Brasil</span></div><div><span>Projeto</span><span id="modalProjectIndex">01 / 04</span></div></div>
-      <a class="btn-primary modal-contact" href="mailto:contato@construtorajust.com.br" data-cursor="INTERESSE"><span>Tenho interesse</span><span>→</span></a>
-    </div>
   </aside>
 
   <script src="assets/js/gsap.min.js"></script>

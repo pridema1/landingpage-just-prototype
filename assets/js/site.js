@@ -1,4 +1,4 @@
-/* JUST — base: utilitários, smooth scroll, cursor, header, hero, menu, modal.
+/* JUST — base: utilitários, smooth scroll, cursor, header, hero e menu.
    Script clássico (não módulo): file:// bloqueia import. Publica window.JUST. */
 window.JUST = (function () {
   'use strict';
@@ -329,75 +329,6 @@ window.JUST = (function () {
   $('.menu-trigger').addEventListener('click', function () { setMenu(true); });
   menuClose.addEventListener('click', function () { setMenu(false); });
 
-  /* ---------- MODAL ---------- */
-  var modal = $('.project-modal'), modalVideo = $('.modal-media video'), modalImage = $('.modal-media img'), modalTitle = $('.modal-copy h3');
-  var modalDescription = $('#modalProjectDescription'), modalType = $('#modalProjectType'), modalLocation = $('#modalProjectLocation');
-  var modalIndex = $('#modalProjectIndex'), modalContact = $('.modal-contact'), modalPreviousFocus = null;
-  var projectData = [
-    { title: 'BLANK RESIDENCE', type: 'Residencial de alto padrão', location: 'Maringá · Paraná · Brasil', description: 'Uma leitura premium do viver contemporâneo, com arquitetura, paisagismo e experiência pensados como um único sistema.', src: 'assets/video-03.mp4', poster: 'assets/blank-residence.png' },
-    { title: 'NEO HOUSE', type: 'Arquitetura contemporânea', location: 'Maringá · Paraná · Brasil', description: 'Linhas precisas e uma experiência de morar pensada para a vida urbana, com equilíbrio entre presença e conforto.', src: 'assets/video-02.mp4', poster: 'assets/neo-house.jpg' },
-    { title: 'TRAVÉZA', type: 'Residencial contemporâneo', location: 'Maringá · Paraná · Brasil', description: 'Um residencial de presença marcante, desenhado para combinar conforto, materialidade e relação com a cidade.', src: 'assets/video-01.mp4', poster: 'assets/traveza.jpg' },
-    { title: 'CIPRIANO', type: 'Residencial de alto padrão', location: 'Maringá · Paraná · Brasil', description: 'Proporção, materialidade e permanência reunidas em uma experiência residencial autoral.', src: '', poster: 'assets/cipriano.jpg' }
-  ];
-  API.projectData = projectData;
-
-  function openProject(i) {
-    var p = projectData[i];
-    modalPreviousFocus = document.activeElement;
-    modalTitle.textContent = p.title;
-    modalDescription.textContent = p.description;
-    modalType.textContent = p.type;
-    modalLocation.textContent = p.location;
-    modalIndex.textContent = String(i + 1).padStart(2, '0') + ' / ' + String(projectData.length).padStart(2, '0');
-    modalContact.href = 'mailto:contato@construtorajust.com.br?subject=' + encodeURIComponent('Interesse em ' + p.title);
-    modalVideo.classList.toggle('active', !!p.src);
-    modalImage.classList.toggle('active', !p.src);
-    modalImage.src = p.poster;
-    modalImage.alt = p.title;
-    if (p.src) modalVideo.src = p.src;
-    else { modalVideo.pause(); modalVideo.removeAttribute('src'); }
-    body.classList.add('modal-open');
-    modal.setAttribute('aria-hidden', 'false');
-    $('.modal-close').focus();
-    if (p.src) setTimeout(function () { playSafe(modalVideo); }, 180);
-  }
-  function closeProject() {
-    body.classList.remove('modal-open');
-    modal.setAttribute('aria-hidden', 'true');
-    modalVideo.pause();
-    modalVideo.classList.remove('active');
-    modalImage.classList.remove('active');
-    setTimeout(function () { modalVideo.removeAttribute('src'); modalImage.removeAttribute('src'); }, 900);
-    if (modalPreviousFocus && modalPreviousFocus.focus) { modalPreviousFocus.focus(); modalPreviousFocus = null; }
-  }
-  API.openProject = openProject;
-
-  /* ---------- FOOTER: LINKS COM PREVIEW ---------- */
-  var footer = $('.footer'), footerPreview = $('.footer-preview', footer), footerPreviewImage = $('img', footerPreview);
-  function showFooterPreview(i) {
-    if (!footer || !footerPreview || !footerPreviewImage) return;
-    footerPreviewImage.src = projectData[i].poster;
-    footerPreviewImage.alt = projectData[i].title;
-    footerPreview.classList.add('is-visible');
-  }
-  function hideFooterPreview() { if (footerPreview) footerPreview.classList.remove('is-visible'); }
-  $$('[data-project-link]').forEach(function (link) {
-    var i = +link.dataset.projectLink;
-    link.addEventListener('mouseenter', function () { showFooterPreview(i); });
-    link.addEventListener('mouseleave', hideFooterPreview);
-    link.addEventListener('focus', function () { showFooterPreview(i); });
-    link.addEventListener('blur', hideFooterPreview);
-    link.addEventListener('click', function (e) { e.preventDefault(); openProject(i); });
-  });
-
-  $$('.project-card').forEach(function (card) {
-    card.addEventListener('click', function () { openProject(+card.dataset.project); });
-    card.addEventListener('keydown', function (e) {
-      if (e.key !== 'Enter' && e.key !== ' ') return;
-      e.preventDefault();
-      openProject(+card.dataset.project);
-    });
-  });
   function trapFocus(e, root) {
     var focusable = $$('a[href],button:not([disabled]),[tabindex]:not([tabindex="-1"])', root).filter(function (el) { return el.offsetParent !== null; });
     if (!focusable.length) return;
@@ -405,13 +336,7 @@ window.JUST = (function () {
     if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
     else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
   }
-  $('.modal-close').addEventListener('click', closeProject);
   addEventListener('keydown', function (e) {
-    if (body.classList.contains('modal-open')) {
-      if (e.key === 'Tab') trapFocus(e, modal);
-      if (e.key === 'Escape') closeProject();
-      return;
-    }
     if (body.classList.contains('menu-open')) {
       if (e.key === 'Tab') trapFocus(e, menu);
       if (e.key === 'Escape') setMenu(false);
