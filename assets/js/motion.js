@@ -147,7 +147,7 @@
     var title = $('.np-title', card);
     var count = $('.np-count');
     var hint = $('.np-hint');
-    var names = ['BLANK RESIDENCE', 'NEO HOUSE', 'TRAVÉZA', 'CIPRIANO', 'MATERA'];
+    var names = ['BLANK RESIDENCE', 'NEO HOUSE', 'TRAVÉZA', 'MATERA'];
     var current = -1;
     var last = -1;
 

@@ -19,7 +19,6 @@ Arquivos:
   assets/blank-residence.png
   assets/neo-house.jpg       capas oficiais dos empreendimentos
   assets/traveza.jpg
-  assets/cipriano.jpg
   assets/projects/             renders oficiais dos catálogos por empreendimento
   empreendimentos/              páginas Blank Residence, Matera, NEO House e Travéza
 
@@ -40,7 +39,7 @@ Efeitos vindos do SOHub:
 
 Efeitos preservados do protótipo original:
 - 3 vídeos no hero com thumbnails, setas e drag lateral;
-- 4 empreendimentos com capas oficiais: Blank Residence, Neo House, Travéza e Cipriano;
+- 4 empreendimentos com capas oficiais: Blank Residence, Neo House, Travéza e Matera;
 - transição de vídeo com crossfade e deslocamento lateral suave;
 - parallax do hero pelo mouse;
 - cursor contextual;
